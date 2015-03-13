@@ -2,7 +2,7 @@
 ![](https://camo.githubusercontent.com/5eac524794d4792fe0c11eec4989cd4ad156f319/687474703a2f2f69636f6e732e69636f6e617263686976652e636f6d2f69636f6e732f73696d696f67726170686963732f6d697865642f3132382f4d61696c426f782d69636f6e2e706e67)
 
 ### Description
-A simple Phishing Framework Library with a CLI tool. The project was born out of necessity on projects. Even though there are many projects out there, we were not able to find a suitable solution that gave us both easy of use and customizability.
+A Phishing Framework with a CLI tool as its main interface. The project was born out of necessity on projects. Even though there are many projects out there, we were not able to find a suitable solution that gave us both easy of use and customizability.
 
 Cartero is a modular project divided into commands that perform independent tasks (i.e. Mailer, Cloner, Listener, AdminConsole, etc...). In addition each sub-command has options.
 
