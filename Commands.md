@@ -275,8 +275,8 @@ Common options:
 The Admin Web is a simple Web-Application that allows to list information about each Campaign.
 
 ```shell
-❯❯❯ ./cartero AdminConsole
-Usage: Cartero AdminConsole [options]
+❯❯❯ ./cartero AdminWeb
+Usage: Cartero AdminWeb [options]
     -i, --ip [1.1.1.1]               Sets IP interface, default is 0.0.0.0
     -p [PORT_1,PORT_2,..,PORT_N],    Sets Email Payload Ports to scan
         --ports
@@ -288,7 +288,7 @@ Common options:
     -h, --help                       Show this message
         --list-options               Show list of available options
 ```
-
+![](https://raw.githubusercontent.com/wiki/Section9Labs/Cartero/img/AdminWeb_home.png)
 #### AdminConsole
 The Admin Console is CLI tool that allows to list information about Persons, Campaigns, Hits and Credentials gathered.
 ```shell
