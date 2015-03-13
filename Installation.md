@@ -1,6 +1,5 @@
-### Installation
-
-##### Automated Installation
+## Automated Installation
+If you are lazy, and just want things to work. Well you might want to go into the Manual Installation write-up or you might want to blindly trust a curl download that pipes itself to bash and executes things on your machine.
 
 Using brew 2.1.5 ruby as default ruby library
 ```shell
@@ -10,6 +9,9 @@ Using RVM 2.1.5 ruby installation
 ```shell
 ❯❯❯ curl -L https://raw.githubusercontent.com/Section9Labs/Cartero/master/data/scripts/setup.sh | bash -s -- -r
 ```
+
+## Manual Installation
+
 #### Dependencies
 ##### Ruby
 ```shell

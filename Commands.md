@@ -1,5 +1,3 @@
-# Commands
-
 #### Mongo
 This is a simple Wrapper for MongoDB that allows us to start stop the database with the corresponding commands and on the correct ~/.cartero path.
 
