@@ -1,2 +1,2 @@
-[Installation](Installation.md)
-[Commands](Commands.md)
+- [Installation](Installation.md)
+- [Commands](Commands.md)
