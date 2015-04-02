@@ -1,4 +1,4 @@
-* [Home](Home.md)
+* [Home](Home)
 * [Installation](Installation.md)
 * [Config](config.md)
 * [Commands](Commands.md)
