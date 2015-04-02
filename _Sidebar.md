@@ -1,0 +1,5 @@
+* [Home](Home.md)
+* [Installation](Installation.md)
+* [Config](config.md)
+* [Commands](Commands.md)
+* [WhishList](WhishList.md)
