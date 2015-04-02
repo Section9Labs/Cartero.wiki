@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Installation](Installation.md)
+* [Installation](Installation)
 * [Config](config.md)
 * [Commands](Commands.md)
  * [AdminConsole](Commands/AdminConsole.md)
