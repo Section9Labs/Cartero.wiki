@@ -1,5 +1,7 @@
 ### Building Commands
-Commands have a fairly simple and straighforward design. Each commands needs to be stored either in **_Cartero/lib/cartero/commands/*.rb_** and **_~/.cartero/commands/*.rb_**; in order to be picked up by the Framework. Additionally, they need inheret from **::Cartero:Command** and be part of **Cartero::Commands**. The name of the command should also by coding style follow Capitalize system.  **CommandName** should be stored on a **command_name.rb** file. 
+Commands have a fairly simple and straighforward design. Each commands needs to be stored either in **_Cartero/lib/cartero/commands/*.rb_** and **_~/.cartero/commands/*.rb_**; in order to be picked up by the Framework. 
+
+Additionally, they need inheret from **::Cartero:Command** and be part of **Cartero::Commands**. The name of the command should also by coding style follow Capitalize system.  **CommandName** should be stored on a **command_name.rb** file. 
 
 ```ruby
 module Cartero
