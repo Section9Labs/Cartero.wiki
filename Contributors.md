@@ -1,5 +1,5 @@
 #### Lead Developers
-- Matias P. Brutti - @FreedomCoder
+- Matias P. Brutti - [@FreedomCoder](https://github.com/FreedomCoder)
 
 #### Contributors
-- Travis Morrow - @einsTMO
+- Travis Morrow - [@einsTMO](https://github.com/einsTMO)
