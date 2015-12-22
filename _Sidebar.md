@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
+* [Community](community)
 * [Config](config)
 * [Commands](Commands)
  * [AdminConsole](AdminConsole)
